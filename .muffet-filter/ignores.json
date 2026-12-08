@@ -118,5 +118,9 @@
   {
      "url": "https://github.com/rizal72/TimeCapsule-Pi/blob/main/MANUAL_INSTALL.md",
      "error": "503"
+  },
+  {
+    "url": "https://bhamail.github.io/js/slideshow.js",
+    "error": "error when dialing .*"
   }
 ]
