@@ -122,5 +122,13 @@
   {
     "url": "https://bhamail.github.io/js/slideshow.js",
     "error": "error when dialing .*"
+  },
+  {
+    "url": "https://news.apache.org/.*",
+    "error": "403"
+  },
+  {
+    "url": "https://privacy.apache.org/policies/privacy-policy-public.html",
+    "error": "fasthttp: timeout"
   }
 ]
