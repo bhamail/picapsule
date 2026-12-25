@@ -24,6 +24,10 @@
     "error": "id #apply not found"
   },
   {
+    "url": "https://www.apache.org/foundation/leadership",
+    "error": "404"
+  },
+  {
     "url": "https://infra-reports.apache.org/#uptime",
     "error": "id #uptime not found"
   },
